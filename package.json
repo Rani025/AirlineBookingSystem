@@ -1,0 +1,15 @@
+{
+  "name": "airline-booking-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "POM-based regression tests for the QAClickJet flight booking demo",
+  "scripts": {
+    "test": "playwright test",
+    "test:p0": "playwright test tests/p0-flight-booking.spec.js",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0"
+  }
+}
